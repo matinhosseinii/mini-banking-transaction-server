@@ -1,0 +1,1 @@
+{"event": {"schema_version": 1, "event_id": "529b3168-ddc6-5890-b4d3-a4657d362a6d", "transaction_id": "exp05-20261217184815-corrected", "account_id": "exp05-20261217184815-recovered", "event_type": "DEPOSIT", "amount": "25.00", "currency": "USD", "occurred_at": "2026-12-17T18:48:27.003334Z", "account_sequence": 1}, "partition": 1, "offset": 69}

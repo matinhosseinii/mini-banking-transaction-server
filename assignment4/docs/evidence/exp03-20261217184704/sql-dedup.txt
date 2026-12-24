@@ -1,0 +1,16 @@
+      group_id       |               event_id               | count 
+---------------------+--------------------------------------+-------
+ financial-analytics | c2186205-0422-4d6b-ba30-d30255b2fad5 |     1
+ fraud-detection     | c2186205-0422-4d6b-ba30-d30255b2fad5 |     1
+(2 rows)
+
+ event_count | signed_flow 
+-------------+-------------
+           1 |      123.45
+(1 row)
+
+ count 
+-------
+     1
+(1 row)
+

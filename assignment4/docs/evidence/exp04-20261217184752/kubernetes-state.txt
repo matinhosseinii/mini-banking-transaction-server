@@ -1,0 +1,20 @@
+NAME                             READY   STATUS      RESTARTS   AGE     IP               NODE       NOMINATED NODE   READINESS GATES
+pod/analytics-7889cd6cff-94nx4   1/1     Running     0          3m      10.244.120.98    minikube   <none>           <none>
+pod/analytics-7889cd6cff-ndc2s   1/1     Running     0          2m5s    10.244.120.126   minikube   <none>           <none>
+pod/database-migrate-dr4f8       0/1     Completed   0          4m1s    10.244.120.99    minikube   <none>           <none>
+pod/fraud-7879c56f4c-4trnt       1/1     Running     0          3m      10.244.120.113   minikube   <none>           <none>
+pod/fraud-7879c56f4c-lh8ps       1/1     Running     0          2m54s   10.244.120.105   minikube   <none>           <none>
+pod/kafka-0                      1/1     Running     0          4m15s   10.244.120.101   minikube   <none>           <none>
+pod/kafka-topic-init-z9jwk       0/1     Completed   0          4m1s    10.244.120.103   minikube   <none>           <none>
+pod/postgres-0                   1/1     Running     0          4m15s   10.244.120.107   minikube   <none>           <none>
+pod/producer-7f7b8bfc6b-ksrkn    1/1     Running     0          72s     10.244.120.127   minikube   <none>           <none>
+
+NAME                     TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)             AGE     SELECTOR
+service/kafka            ClusterIP   10.108.148.1    <none>        9092/TCP            4m15s   app=kafka
+service/kafka-headless   ClusterIP   None            <none>        9092/TCP,9093/TCP   4m15s   app=kafka
+service/postgres         ClusterIP   10.98.144.120   <none>        5432/TCP            4m15s   app=postgres
+service/producer         ClusterIP   10.105.41.131   <none>        8000/TCP            3m54s   app=producer
+
+NAME                                    STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE     VOLUMEMODE
+persistentvolumeclaim/data-kafka-0      Bound    pvc-66a4860e-07b7-4df7-8adb-5e735d3a76fa   2Gi        RWO            standard       <unset>                 4m15s   Filesystem
+persistentvolumeclaim/data-postgres-0   Bound    pvc-236a7616-612f-43f5-b137-dd79e3ed566c   1Gi        RWO            standard       <unset>                 4m15s   Filesystem

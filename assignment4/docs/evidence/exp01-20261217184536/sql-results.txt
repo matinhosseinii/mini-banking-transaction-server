@@ -1,0 +1,6 @@
+  service  | events | partitions 
+-----------+--------+------------
+ analytics |     60 |          3
+ fraud     |     60 |          3
+(2 rows)
+

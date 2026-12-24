@@ -1,0 +1,6 @@
+      group_id       | count 
+---------------------+-------
+ financial-analytics |    12
+ fraud-detection     |    12
+(2 rows)
+

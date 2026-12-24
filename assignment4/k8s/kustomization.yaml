@@ -1,0 +1,11 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: assignment4
+resources:
+  - namespace.yaml
+  - configmap.yaml
+  - postgres.yaml
+  - kafka.yaml
+  - jobs.yaml
+  - applications.yaml
+

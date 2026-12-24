@@ -1,0 +1,5 @@
+
+GROUP           TOPIC            PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                       HOST            CLIENT-ID
+fraud-detection financial-events 0          128             128             0               fraud-fraud-7879c56f4c-4trnt-cdd1750a-b4c1-42af-bf5c-84e3e2becc00 /10.244.120.113 fraud-fraud-7879c56f4c-4trnt
+fraud-detection financial-events 1          68              68              0               fraud-fraud-7879c56f4c-4trnt-cdd1750a-b4c1-42af-bf5c-84e3e2becc00 /10.244.120.113 fraud-fraud-7879c56f4c-4trnt
+fraud-detection financial-events 2          96              96              0               fraud-fraud-7879c56f4c-lh8ps-873e8780-940a-48bc-939b-c4517816896a /10.244.120.105 fraud-fraud-7879c56f4c-lh8ps

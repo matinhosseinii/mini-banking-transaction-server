@@ -1,0 +1,8 @@
+evidence/*
+!evidence/.gitkeep
+
+# Preserve the curated passing-run logs with the tracked documentation.
+!docs/evidence/**/*.log
+__pycache__/
+.pytest_cache/
+.ruff_cache/
