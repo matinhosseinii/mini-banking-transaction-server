@@ -1,0 +1,5 @@
+
+GROUP               TOPIC            PARTITION  NEW-OFFSET
+financial-analytics financial-events 1          72
+financial-analytics financial-events 2          98
+financial-analytics financial-events 0          130

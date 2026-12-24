@@ -1,0 +1,6 @@
+  service  | dedup_rows | unique_events 
+-----------+------------+---------------
+ analytics |        180 |           180
+ fraud     |        180 |           180
+(2 rows)
+

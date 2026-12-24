@@ -1,0 +1,5 @@
+
+GROUP               TOPIC            PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                               HOST            CLIENT-ID
+financial-analytics financial-events 0          20              20              0               analytics-analytics-7889cd6cff-2qd22-cc9c8f42-0440-4e42-bf6b-929638d75408 /10.244.120.108 analytics-analytics-7889cd6cff-2qd22
+financial-analytics financial-events 1          20              20              0               analytics-analytics-7889cd6cff-2qd22-cc9c8f42-0440-4e42-bf6b-929638d75408 /10.244.120.108 analytics-analytics-7889cd6cff-2qd22
+financial-analytics financial-events 2          20              20              0               analytics-analytics-7889cd6cff-94nx4-411980c2-584c-4a7a-8982-c63cfee8d82b /10.244.120.98  analytics-analytics-7889cd6cff-94nx4
